@@ -1,0 +1,5 @@
+.streamlit/secrets.toml
+family_data.json
+__pycache__/
+*.pyc
+.env
